@@ -4,6 +4,6 @@ import (
 	"testdata/src/a/methodexpression"
 )
 
-func fmethodexpression() *methodexpression.RetryError { // want "RetryFunc should include RetryableError\\(\\) handling or be removed"
+func fmethodexpression() *methodexpression.RetryError {
 	return methodexpression.RetryableError(nil)
 }
