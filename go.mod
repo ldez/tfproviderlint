@@ -2,6 +2,8 @@ module github.com/bflad/tfproviderlint
 
 go 1.24.0
 
+toolchain go1.25.5
+
 require (
 	github.com/bflad/gopaniccheck v0.1.0
 	golang.org/x/tools v0.40.0
